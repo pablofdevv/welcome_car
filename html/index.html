@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Zyra Store Welcome Car</title>
+    <link rel="stylesheet" href="evogria-font.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="container" id="menu">
+        <audio id="open-sound" src="sounds/open.mp3" preload="auto"></audio>
+        <audio id="hover-sound" src="sounds/over.wav" preload="auto"></audio>
+
+        <div class="header fade-in fade-1">
+            <div class="header-title-wrapper">
+                <div class="header-title">Nombre del servidor</div>
+                <span class="tag-new">Nuevo</span>
+            </div>
+            <div class="header-subtitle">Información breve</div>
+        </div>
+
+        <div class="img-container fade-in fade-2">
+            <img id="veh-img" src="">
+        </div>
+
+        <div class="title fade-in fade-3" id="veh-name"></div>
+        <div class="description fade-in fade-4" id="veh-desc"></div>
+
+        <div class="stats fade-in fade-5">
+            <div class="stat" id="veh-speed"><i data-lucide="zap"></i><span id="speed-value">Velocidad</span></div>
+            <div class="stat" id="veh-accel"><i data-lucide="trending-up"></i><span id="accel-value">Aceleración</span>
+            </div>
+            <div class="stat" id="veh-fuel"><i data-lucide="fuel"></i><span id="fuel-value">Consumo</span></div>
+        </div>
+
+        <div class="buttons fade-in fade-6">
+            <button class="btn white confirm" id="btn-reclamar"><i data-lucide="check"></i>Recoger Vehículo</button>
+            <button class="btn white cancel" id="btn-cancelar"><i data-lucide="x"></i>Cancelar</button>
+        </div>
+
+        <div class="footer">
+            Zyra Store Welcome Car
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="nui-bridge.js"></script>
+</body>
+
+</html>
